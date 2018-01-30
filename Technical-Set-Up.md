@@ -1,5 +1,5 @@
 # We'd be so happy if you use this!
-The Task Auction makes our life a lot easier. We'd love to hear of other people using for whatever purposes and help you make your chore assignment a little easier, too!. If any aspect of this seems daunting, please do not hesitate to contact us! Easiest would be by right here on github, or you can email us via our house project site:
+The Task Auction makes our life a lot easier. We'd love to hear of other people using for whatever purposes and help you make your chore assignment a little easier, too! If any aspect of this seems daunting, please do not hesitate to contact us! Easiest would be by right here on github, or you can email us via our house project site:
 
 ![](http://schwarz10.de/images/mailto.png)
 
