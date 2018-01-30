@@ -7,4 +7,4 @@ In a Nutshell: You earn points by doing tasks. These points are a metric for you
 The accumulated points can be political power, just a score, or whatever you want.
 
 # Where can I learn more?
-The House Project in which this originated created a[write-up](http://schwarz10.de/taskauction/) describing the philosophy behind the system.
+The House Project in which this originated created a [write-up](http://schwarz10.de/taskauction/) describing the philosophy behind the system.
