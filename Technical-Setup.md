@@ -14,7 +14,7 @@ Prototype! This software is mostly a hacked together proof of concept. There hav
 * mysql server
 
 ## Development Setup
-```
+```bash
 # install node env
 $ sudo npm install -g ionic cordova 
 $ cd path/to/your/cloned/taskauction
@@ -38,11 +38,11 @@ $ ionic serve
 Everything frontend lives in src/. Backend consists of only 1 file: backend/slingshot.php
 
 ## Building for production
-```
+```bash
 # to optimize, minify and whatnot:
 $ ionic build --prod
 # cross your fingers and hope for the best. Good luck!
 # results will be in www/
 ```
 
-To build for Android, IOS etc. check the ionic docs. You will also need numerous other things installed on your system for that. The error messages are usually helpful if something is missing. That being said, there is not much of an advantage of a native app in this case.
+*To build for Android, IOS etc. check the ionic docs. You will also need numerous other things installed on your system for that. The error messages are usually helpful if something is missing. That being said, there is not much of an advantage of a native app in this case.*
