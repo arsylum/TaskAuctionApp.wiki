@@ -23,8 +23,8 @@ $ npm install
 # create database and credentials file
 # create a mysql database and import setup-db.sql
 $ cd backend
-$ cp db-sample.ini db.ini
-$ nano db.ini # put in your db credentials
+$ cp db-sample.conf.php db.conf.php
+$ nano db.conf.php # put in your db credentials
 
 # provide the path of slingshot.php on your server
 $ cd ../src/providers/config
