@@ -4,7 +4,7 @@ The Task Auction makes our life a lot easier. We'd love to hear of other people 
 ![](http://schwarz10.de/images/mailto.png)
 
 # Warning
-Prototype! This software is mostly a hacked together proof of concept. There have been no quality standards, no tests, no security, no documentation, no coherent plan or architecture. Yet it has already proven useful and is released here for whoever finds it interesting. Once the system itself evolves, a more efficient, secure, robust and maintainable rebuild is in order.
+>**Prototype!** This software is mostly a hacked together proof of concept. There have been no quality standards, no tests, no security, no documentation, no coherent plan or architecture, minimal maintainability. Yet it has already proven useful and is released here for whoever finds it interesting. Once the system itself evolves, a more efficient, secure, robust and maintainable rebuild is in order.
 
 # Set-Up
 
